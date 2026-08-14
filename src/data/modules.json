@@ -1,0 +1,60 @@
+{
+  "modules": [
+    {
+      "id": "classification",
+      "name": "基础分类",
+      "description": "眼睑结膜恶性肿瘤的基础分类与良恶性鉴别",
+      "roles": ["doctor", "researcher"],
+      "icon": "📋",
+      "questionCount": 15
+    },
+    {
+      "id": "diagnosis",
+      "name": "如何诊断",
+      "description": "典型疾病特点、诊断要点与鉴别诊断",
+      "roles": ["doctor"],
+      "icon": "🔍",
+      "questionCount": 15
+    },
+    {
+      "id": "treatment-clinic",
+      "name": "治疗方式",
+      "description": "临床治疗与药物治疗方案",
+      "roles": ["doctor"],
+      "icon": "💊",
+      "questionCount": 15
+    },
+    {
+      "id": "symptoms",
+      "name": "表型特点",
+      "description": "生活中如何发现、危险信号识别",
+      "roles": ["public"],
+      "icon": "👁️",
+      "questionCount": 15
+    },
+    {
+      "id": "prevention",
+      "name": "日常防范",
+      "description": "预防措施与生活习惯",
+      "roles": ["public"],
+      "icon": "🛡️",
+      "questionCount": 15
+    },
+    {
+      "id": "epidemiology",
+      "name": "流行病学",
+      "description": "发病率、高危因素与人群分布",
+      "roles": ["researcher"],
+      "icon": "📊",
+      "questionCount": 15
+    },
+    {
+      "id": "treatment-research",
+      "name": "治疗方式",
+      "description": "研究前沿、靶向治疗与免疫治疗",
+      "roles": ["researcher"],
+      "icon": "🧬",
+      "questionCount": 15
+    }
+  ]
+}

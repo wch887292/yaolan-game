@@ -1,0 +1,268 @@
+/* ====== 暗色主题 ====== */
+[data-theme="dark"] {
+  --color-primary: #60a5fa;
+  --color-primary-dark: #3b82f6;
+  --color-primary-light: #93c5fd;
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+  --color-bg-light: #1e1e2e;
+  --color-card-bg: #2a2a3e;
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-text-light: #64748b;
+  --color-border: #334155;
+
+  --bg-gradient: linear-gradient(135deg, #1e1e2e 0%, #2a2a3e 50%, #1a1a2e 100%);
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --card-border: 1px solid #334155;
+}
+
+[data-theme="dark"] body {
+  background: var(--bg-gradient);
+  color: var(--color-text-primary);
+}
+
+/* 卡片背景 */
+[data-theme="dark"] .bg-white {
+  background-color: var(--color-card-bg) !important;
+}
+
+[data-theme="dark"] .bg-gray-50 {
+  background-color: #1e1e2e !important;
+}
+
+[data-theme="dark"] .bg-gray-100 {
+  background-color: #252538 !important;
+}
+
+[data-theme="dark"] .bg-gray-200 {
+  background-color: #334155 !important;
+}
+
+[data-theme="dark"] .bg-white\/80 {
+  background-color: rgba(42, 42, 62, 0.8) !important;
+}
+
+/* 反馈/徽章背景 */
+[data-theme="dark"] .bg-red-50 {
+  background-color: rgba(248, 113, 113, 0.1) !important;
+}
+[data-theme="dark"] .bg-green-50 {
+  background-color: rgba(74, 222, 128, 0.1) !important;
+}
+[data-theme="dark"] .bg-blue-50 {
+  background-color: rgba(96, 165, 250, 0.1) !important;
+}
+[data-theme="dark"] .bg-purple-50 {
+  background-color: rgba(168, 85, 247, 0.1) !important;
+}
+[data-theme="dark"] .bg-yellow-50 {
+  background-color: rgba(251, 191, 36, 0.1) !important;
+}
+[data-theme="dark"] .bg-orange-50 {
+  background-color: rgba(251, 146, 60, 0.1) !important;
+}
+
+/* 文字颜色 */
+[data-theme="dark"] .text-gray-500,
+[data-theme="dark"] .text-gray-400,
+[data-theme="dark"] .text-gray-600 {
+  color: var(--color-text-secondary) !important;
+}
+
+[data-theme="dark"] .text-gray-700,
+[data-theme="dark"] .text-gray-800 {
+  color: var(--color-text-primary) !important;
+}
+
+[data-theme="dark"] .text-gray-900 {
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .text-white {
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .text-blue-600 {
+  color: #60a5fa !important;
+}
+[data-theme="dark"] .text-green-600 {
+  color: #4ade80 !important;
+}
+[data-theme="dark"] .text-purple-600 {
+  color: #a78bfa !important;
+}
+[data-theme="dark"] .text-red-500 {
+  color: #f87171 !important;
+}
+[data-theme="dark"] .text-green-500 {
+  color: #4ade80 !important;
+}
+[data-theme="dark"] .text-yellow-500 {
+  color: #fbbf24 !important;
+}
+[data-theme="dark"] .text-yellow-600 {
+  color: #fbbf24 !important;
+}
+[data-theme="dark"] .text-yellow-700 {
+  color: #fbbf24 !important;
+}
+
+/* 边框 */
+[data-theme="dark"] .border-gray-200 {
+  border-color: var(--color-border) !important;
+}
+
+[data-theme="dark"] .border-l-blue-500 {
+  border-left-color: #60a5fa !important;
+}
+[data-theme="dark"] .border-l-green-500 {
+  border-left-color: #4ade80 !important;
+}
+[data-theme="dark"] .border-l-purple-500 {
+  border-left-color: #a78bfa !important;
+}
+
+[data-theme="dark"] .border-blue-300,
+[data-theme="dark"] .border-green-300,
+[data-theme="dark"] .border-purple-300,
+[data-theme="dark"] .border-yellow-300,
+[data-theme="dark"] .border-orange-300 {
+  border-color: var(--color-border) !important;
+}
+
+/* 阴影 */
+[data-theme="dark"] .shadow-lg,
+[data-theme="dark"] .shadow-xl,
+[data-theme="dark"] .shadow-md {
+  box-shadow: var(--card-shadow) !important;
+}
+
+/* 按钮 hover 状态 */
+[data-theme="dark"] .hover\:border-primary:hover {
+  border-color: var(--color-primary) !important;
+}
+[data-theme="dark"] .hover\:bg-blue-50:hover {
+  background-color: rgba(96, 165, 250, 0.1) !important;
+}
+[data-theme="dark"] .hover\:shadow-lg:hover {
+  box-shadow: var(--card-shadow) !important;
+}
+
+/* 答题选项 */
+[data-theme="dark"] .border-primary {
+  border-color: var(--color-primary) !important;
+}
+[data-theme="dark"] .border-success {
+  border-color: var(--color-success) !important;
+}
+[data-theme="dark"] .border-danger {
+  border-color: var(--color-danger) !important;
+}
+
+/* 进度条 */
+[data-theme="dark"] .bg-blue-500 {
+  background-color: #60a5fa !important;
+}
+[data-theme="dark"] .bg-green-500 {
+  background-color: #4ade80 !important;
+}
+[data-theme="dark"] .bg-purple-500 {
+  background-color: #a78bfa !important;
+}
+
+/* ====== 医疗主题 ====== */
+[data-theme="medical"] {
+  --color-primary: #0d9488;
+  --color-primary-dark: #0f766e;
+  --color-primary-light: #14b8a6;
+  --color-success: #059669;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-bg-light: #ecfdf5;
+  --color-card-bg: #ffffff;
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #4b5563;
+  --color-text-light: #9ca3af;
+  --color-border: #d1fae5;
+
+  --bg-gradient: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 50%, #f8fafc 100%);
+  --card-shadow: 0 4px 20px rgba(13, 148, 136, 0.1);
+  --card-border: 1px solid #d1fae5;
+}
+
+[data-theme="medical"] body {
+  background: var(--bg-gradient);
+  color: var(--color-text-primary);
+}
+
+[data-theme="medical"] .shadow-lg,
+[data-theme="medical"] .shadow-xl,
+[data-theme="medical"] .shadow-md {
+  box-shadow: var(--card-shadow) !important;
+}
+
+[data-theme="medical"] .bg-white\/80 {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+[data-theme="medical"] .bg-blue-500,
+[data-theme="medical"] .bg-blue-600 {
+  background-color: var(--color-primary) !important;
+}
+
+[data-theme="medical"] .hover\:bg-blue-700:hover {
+  background-color: var(--color-primary-dark) !important;
+}
+
+[data-theme="medical"] .bg-blue-50 {
+  background-color: #ecfdf5 !important;
+}
+
+[data-theme="medical"] .border-l-blue-500 {
+  border-left-color: var(--color-primary) !important;
+}
+[data-theme="medical"] .border-l-green-500 {
+  border-left-color: var(--color-primary) !important;
+}
+[data-theme="medical"] .border-l-purple-500 {
+  border-left-color: var(--color-primary) !important;
+}
+
+[data-theme="medical"] .text-blue-600 {
+  color: #0d9488 !important;
+}
+[data-theme="medical"] .text-green-600 {
+  color: #059669 !important;
+}
+[data-theme="medical"] .text-purple-600 {
+  color: #0d9488 !important;
+}
+
+[data-theme="medical"] .border-gray-200 {
+  border-color: #d1fae5 !important;
+}
+
+[data-theme="medical"] .bg-green-50 {
+  background-color: #ecfdf5 !important;
+}
+[data-theme="medical"] .bg-purple-50 {
+  background-color: #ecfdf5 !important;
+}
+[data-theme="medical"] .bg-red-50 {
+  background-color: #fef2f2 !important;
+}
+[data-theme="medical"] .bg-yellow-50 {
+  background-color: #fffbeb !important;
+}
+[data-theme="medical"] .bg-orange-50 {
+  background-color: #fff7ed !important;
+}
+
+[data-theme="medical"] .hover\:border-primary:hover {
+  border-color: var(--color-primary) !important;
+}
+[data-theme="medical"] .hover\:bg-blue-50:hover {
+  background-color: #ecfdf5 !important;
+}

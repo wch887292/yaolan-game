@@ -1,0 +1,40 @@
+{
+  "roles": [
+    {
+      "id": "doctor",
+      "name": "医生",
+      "icon": "🩺",
+      "description": "你是一名经验丰富的眼睑结膜恶性肿瘤领域的医生，需要接诊大量眼睑、结膜不适的患者。眼睑结膜恶性肿瘤由于表观特征不明显，容易被当成\"麦粒肿\"\"结膜炎\"，作为医生你需要减少误诊和延误，保证患者的健康。",
+      "difficulty": "专业级",
+      "difficultyLevel": 3,
+      "color": "from-blue-500 to-blue-700",
+      "bgColor": "bg-blue-50",
+      "modules": ["classification", "diagnosis", "treatment-clinic"],
+      "knowledge": "眼睑结膜恶性肿瘤的基础分类：\n• 基底细胞癌 - 最常见的眼睑恶性肿瘤\n• 鳞状细胞癌 - 第二位常见\n• 皮脂腺癌 - 恶性程度较高\n• 恶性黑色素瘤 - 少见但恶性程度高\n\n诊断要点：注意与霰粒肿、麦粒肿、结膜炎等良性疾病鉴别。"
+    },
+    {
+      "id": "public",
+      "name": "普通人",
+      "icon": "👤",
+      "description": "在生活中偶尔会发现眼皮发红、长小疙瘩、结膜长斑，总以为只是发炎或上火。但你最近了解到，很多眼睑结膜恶性肿瘤早期症状非常隐蔽，很容易被忽略。为了自己和家人的眼部健康，你需要掌握如何识别危险信号、了解基本防治知识。",
+      "difficulty": "入门级",
+      "difficultyLevel": 1,
+      "color": "from-green-500 to-green-700",
+      "bgColor": "bg-green-50",
+      "modules": ["symptoms", "prevention"],
+      "knowledge": "生活中如何发现眼睑结膜肿瘤：\n• 眼睑皮肤长期不愈合的破溃溃疡\n• 珍珠样半透明小结节\n• 结膜上快速变大的黑色或褐色斑块\n• 睫毛局部脱落、睑缘增厚溃烂\n\n日常防范：\n• 防紫外线，外出戴遮阳帽/墨镜\n• 发现异常及时到眼科检查\n• 避免长期揉眼刺激"
+    },
+    {
+      "id": "researcher",
+      "name": "研究者",
+      "icon": "🔬",
+      "description": "你长期专注于眼表肿瘤基础与临床研究，关注眼睑结膜恶性肿瘤的分类、诊断特点与前沿治疗进展。当前公众对这类疾病认知不足，误诊率高、早期发现率低。",
+      "difficulty": "研究级",
+      "difficultyLevel": 4,
+      "color": "from-purple-500 to-purple-700",
+      "bgColor": "bg-purple-50",
+      "modules": ["classification", "epidemiology", "treatment-research"],
+      "knowledge": "疾病分类：\n• 基底细胞癌 - 占眼睑恶性肿瘤80%以上\n• 鳞状细胞癌 - 第二位\n• 皮脂腺癌 - 多发生于老年女性\n• 恶性黑色素瘤 - 相对少见\n\n流行病学要点：\n• 高发年龄：50岁以上\n• 紫外线是最重要的环境危险因素\n• 男性略多于女性\n• 肤色浅人群风险更高"
+    }
+  ]
+}

@@ -4,9 +4,9 @@
 
 > 基于 Vue 3 + Vite 的轻量互动问答游戏前端，面向教育与科普场景，支持题库驱动的多轮互动答题体验。
 
-本项目由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护，是飞虹智 klAI 开源生态的一部分。
+本项目由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护，是虹启智 klAI 开源生态的一部分。
 
-- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
+- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 虹启智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 
 ---

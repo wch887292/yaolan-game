@@ -4,9 +4,9 @@
 
 > 中文: [README.md](README.md)
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**, part of the Feihongzhi klAI open-source ecosystem.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**, part of the Hongqizhi klAI open-source ecosystem.
 
-- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 
 ## 🧩 Introduction
@@ -82,7 +82,7 @@ Edit the question files under `src/data/` to replace the bank. Fields typically 
 
 ## 📄 License & Contact
 
-- **Developer**: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center
+- **Developer**: Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center
 - **Lead**: Wu Cihong
 - **Licensing**: contact the author for commercial licensing.
 
